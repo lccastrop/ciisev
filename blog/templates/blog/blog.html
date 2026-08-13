@@ -1,0 +1,25 @@
+{% extends "CIISEVAppPrincipal/base.html" %}
+{% load static %}
+{% block contenedorSecundario%}
+
+<div class="contenedorInicial">
+    <h1>PUBLICACIONES</h1>
+    <h3>
+        Aquí encontrará las publicaciones del equipo
+    </h3>
+    <a href="#cuerpo">VER</a>
+</div>
+<div class="contenedorSecundario">
+    <section class="cuerpo" id="cuerpo">
+        <section class="cuerpo principal">
+            {% for publicacion in publicaciones %}
+            <h1> Título: {{publicacion.titulo}} </h1><br>
+            <h4> Resumen:</h4> <br>
+            <p>{{publicacion.resumen}}</p>
+            <h5> Creado: {{publicacion.created}} </h5>
+            <a href="{{publicacion.archivopdf.url}}">Descargar PDF</a>
+            {% endfor %}
+        </section>
+    </section>
+</div>
+{% endblock %}

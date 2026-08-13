@@ -1,0 +1,149 @@
+{% extends "CIISEVAppPrincipal/base.html" %}
+{% load static %}
+{% block contenedorSecundario%}
+
+<div class="contenedorInicial">
+    <div class="contenedor_100">
+        <h1 class="titulo_Principal"> | AAISEV |
+            MINERÍA DE DATOS</h1>
+    </div>
+    {% if user.is_authenticated %}
+    <div class="contenedor_100">
+        <div class="contenedor_33">
+
+            <h2 class="titulo_ContenidoPrincipal">Twitter</h2>
+            <div class="contenedor_100_columna">
+                <h2 class="titulo_ContenidoSecundario">Perfil</h2>
+
+                <form method="post" enctype="multipart/form-data" class="formulario_Principal">
+                    {% csrf_token %}
+                    {{ form.as_p }}
+                    <button type="submit">Minar datos</button>
+                </form>
+                <p class="parrafo_botones">
+                    <a class="btn_verde" href="{% url 'subir_archivo' %}">Subir</a>
+                    <a class="btn_verde" href="{% url 'lista_archivos' %}">Lista archivos</a>
+                </p>
+
+            </div>
+
+        </div>
+        <div class="contenedor_33">
+            <h2 class="titulo_ContenidoPrincipal">Facebook</h2>
+            <div class="contenedor_100_columna">
+                <h2 class="titulo_ContenidoSecundario">Análisis de Sentimiento</h2>
+                <p class="parrafo">
+                    Análisis de conglomerado <br>
+                <p class="parrafo_botones">
+                    <a class="btn_verde" href="#">Analizar</a>
+                </p>
+                </p>
+            </div>
+            <div class="contenedor_100_columna">
+                <h2 class="titulo_ContenidoSecundario">Youtube</h2>
+                <p class="parrafo">
+                    Análisis de conglomerado </p>
+                <p class="parrafo_botones">
+                    <a class="btn_verde" href="#">Analizar</a>
+                </p>
+            </div>
+            <div class="contenedor_100_columna">
+                <h2 class="titulo_ContenidoSecundario">Gráficas</h2>
+                <p class="parrafo">
+                    Gráficos </p>
+                <p class="parrafo_botones">
+                    <a class="btn_verde" href="#">Graficar</a>
+
+                </p>
+            </div>
+
+        </div>
+        <div class="contenedor_33">
+            <h2 class="titulo_ContenidoPrincipal">Informe de interpretación de Datos</h2>
+        </div>
+    </div>
+
+
+    <!-- NO AUTENTICADO  NO AUTENTICADO  NO AUTENTICADO  NO AUTENTICADO  NO AUTENTICADO  NO AUTENTICADO>>>> -->
+    {% else %}
+    <div class="contenedor_100">
+        <div class="contenedor_33">
+
+            <h2 class="titulo_ContenidoPrincipal">Origen de los datos</h2>
+            <div class="contenedor_100_columna">
+                <h2 class="titulo_ContenidoSecundario">Archivo Plano</h2>
+                <p class="parrafo">
+                    Aquí puede subir sus propios datos que tenga contenidos en archivos planos (txt, csv) <br>
+                <p class="parrafo_botones">
+                    <a class="btn_verde" href="{% url 'logear' %}">Login</a>
+                    <a class="btn_verde" href="{% url 'Autenticacion' %}">Registrarse</a>
+                </p>
+                </p>
+            </div>
+            <div class="contenedor_100_columna">
+                <h2 class="titulo_ContenidoSecundario">Minería de Datos (Data mining)</h2>
+                <p class="parrafo">
+                    Aquí puede realizar minería de datos (txt, csv) <br>
+                <p class="parrafo_botones">
+                    <a class="btn_verde" href="{% url 'logear' %}">Login</a>
+                    <a class="btn_verde" href="{% url 'Autenticacion' %}">Registrarse</a>
+                </p>
+                </p>
+            </div>
+        </div>
+
+        <div class="contenedor_33">
+            <h2 class="titulo_ContenidoPrincipal">Análisis de Datos</h2>
+            <div class="contenedor_100_columna">
+                <h2 class="titulo_ContenidoSecundario">Análisis de Sentimiento</h2>
+                <p class="parrafo">
+                    Aquí se realiza analisis de sentimiento de sus datos de texto <br>
+                <p class="parrafo_botones">
+                    <a class="btn_verde" href="{% url 'logear' %}">Login</a>
+                    <a class="btn_verde" href="{% url 'Autenticacion' %}">Registrarse</a>
+                </p>
+                </p>
+            </div>
+            <div class="contenedor_100_columna">
+                <h2 class="titulo_ContenidoSecundario">Análisis de Conglomerado</h2>
+                <p class="parrafo">
+                    Análisis de conglomerado <br>
+                <p class="parrafo_botones">
+                    <a class="btn_verde" href="{% url 'logear' %}">Login</a>
+                    <a class="btn_verde" href="{% url 'Autenticacion' %}">Registrarse</a>
+                </p>
+                </p>
+            </div>
+            <div class="contenedor_100_columna">
+                <h2 class="titulo_ContenidoSecundario">Gráficas</h2>
+                <p class="parrafo">
+                    Gráficos <br>
+                <p class="parrafo_botones">
+                    <a class="btn_verde" href="{% url 'logear' %}">Login</a>
+                    <a class="btn_verde" href="{% url 'Autenticacion' %}">Registrarse</a>
+                </p>
+                </p>
+            </div>
+
+        </div>
+        <div class="contenedor_33">
+            <h2 class="titulo_ContenidoPrincipal">Informe de interpretación de Datos</h2>
+        </div>
+    </div>
+    {% endif %}
+</div>
+<div class="contenedorSecundario">
+
+    <nav class="cajonBlanco">
+        <h1>ORIGEN DE LOS DATOS</h1><br>
+
+        <h2>Archivo Origen</h2>
+        <form method="post" action="" style="color: white;">
+            <button type="submit" class="boton">Subir</button>
+        </form><br>
+
+        <h2>Web Scrapping</h2>
+    </nav>
+
+</div>
+{% endblock %}

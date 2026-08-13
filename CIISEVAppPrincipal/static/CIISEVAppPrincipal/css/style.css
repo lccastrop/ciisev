@@ -1,0 +1,396 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url(../img/fondoVerde.jpeg);
+  font-family: 'Times New Roman', Times, serif;
+  color: white;
+}
+
+/* ESTILO FUENTE ---->*/
+/* ESTILO FUENTE ---->*/
+/* ESTILO FUENTE ---->*/
+.titulo_Principal {
+  font-size: 14px;
+  border: 1px inset rgb(255, 255, 255, .5);
+  background-color: rgba(0, 60, 100, 0.7);
+  text-transform: uppercase;
+  padding: 10px;
+  cursor: default;
+  user-select: none;
+}
+
+.titulo_Principal:hover {
+  background-color: rgba(0, 100, 60, 0.7);
+
+}
+
+.titulo_ContenidoPrincipal {
+  padding: 5px;
+  margin: 2px;
+  background-color: rgba(0, 60, 100, 0.5);
+  user-select: none;
+
+  font-size: 12;
+}
+
+.titulo_ContenidoSecundario {
+  width: fit-content;
+  padding: 5px;
+  margin: 2px 2px 0 2px;
+  background-color: rgba(0, 0, 0, 0.8);
+  user-select: none;
+
+  font-size: 12;
+}
+
+.parrafo {
+  padding: 5px;
+  margin: 2px;
+  background-color: rgba(255, 255, 255, 0.1);
+  user-select: none;
+
+  text-align: justify;
+  font-size: 12;
+
+}
+
+/* <---- ESTILO FUENTE */
+/* <---- ESTILO FUENTE */
+/* <---- ESTILO FUENTE */
+
+
+/* BARRA DE NAVEGACIÓN ---->*/
+/* BARRA DE NAVEGACIÓN ---->*/
+/* BARRA DE NAVEGACIÓN ---->*/
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 5px 0;
+  transition: background-color 0.5s ease;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(0, 60, 100, 0.9);
+
+}
+
+.logo img {
+  filter: drop-shadow(5px 5px 5px rgb(255, 255, 255));
+  width: 70px;
+}
+
+.nav-menu li {
+  display: inline-block;
+}
+
+.nav-menu li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 10px;
+  padding: 0 15px;
+}
+
+.nav-menu li a:hover {
+  color: rgba(0, 100, 60);
+}
+
+.active {
+  background: rgba(0, 100, 60, 0.7);
+}
+
+.active a:hover {
+  color: #fff !important;
+}
+
+#nav-checkbox,
+.nav-toggle {
+  display: none;
+}
+
+/* <---- BARRA DE NAVEGACIÓN */
+/* <---- BARRA DE NAVEGACIÓN */
+/* <---- BARRA DE NAVEGACIÓN */
+
+/* CONTENEDOR INICIAL AZUL ---->*/
+/* CONTENEDOR INICIAL AZUL ---->*/
+/* CONTENEDOR INICIAL AZUL ---->*/
+.contenedorInicial {
+  background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.6)), url("../img/fondo.jpg") no-repeat fixed bottom / cover;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  padding-top: 25px;
+}
+
+/* <----CONTENEDOR INICIAL AZUL */
+/* <----CONTENEDOR INICIAL AZUL */
+/* <----CONTENEDOR INICIAL AZUL */
+
+
+/* CONTENEDORES SEGÚN PORCENTAJE DE PANTALLA ---->*/
+/* CONTENEDORES SEGÚN PORCENTAJE DE PANTALLA ---->*/
+/* CONTENEDORES SEGÚN PORCENTAJE DE PANTALLA ---->*/
+.contenedor_100 {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  padding: 1% 2% 0 2%;
+}
+
+.contenedor_100_columna {
+  background-color: rgba(0, 100, 60, 0.1);
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 5px;
+  margin-right: 5px;
+}
+
+.contenedor_50 {
+  background-color: blue;
+  height: 500px;
+  width: 50%;
+}
+
+.contenedor_33 {
+  background-color: rgba(255, 255, 255, 0.1);
+  height: 500px;
+  width: 33.333%;
+}
+
+/* <---- CONTENEDORES SEGÚN PORCENTAJE DE PANTALLA */
+/* <---- CONTENEDORES SEGÚN PORCENTAJE DE PANTALLA */
+/* <---- CONTENEDORES SEGÚN PORCENTAJE DE PANTALLA */
+
+/* BOTONES ---->*/
+/* BOTONES ---->*/
+/* BOTONES ---->*/
+.parrafo_botones {
+  text-align: right;
+}
+
+a.btn_verde {
+  position: static;
+  height: 18px;
+  background: rgba(35, 214, 29, 0.5);
+  color: #fff;
+  text-decoration: none;
+  font-size: 9px;
+  border-radius: 3px;
+  line-height: 1;
+  padding: 5px 5px;
+  margin: 2px;
+}
+
+a.btn_verde:hover {
+  background: rgba(15, 90, 12, 0.5);
+}
+
+a.btn_rojo {
+  background: rgba(140, 15, 15, 0.7);
+  color: #fff;
+  text-decoration: none;
+  font-size: 9px;
+  border-radius: 3px;
+  line-height: 1;
+  padding: 5px 5px;
+}
+
+a.btn_rojo:hover {
+  background: rgba(80, 8, 8, 0.7);
+}
+
+/* <----BOTONES*/
+/* <----BOTONES*/
+/* <----BOTONES*/
+
+/* CONTENEDOR SECUNDARIO (PARTE VERDE) ---->*/
+/* CONTENEDOR SECUNDARIO (PARTE VERDE) ---->*/
+/* CONTENEDOR SECUNDARIO (PARTE VERDE) ---->*/
+.contenedorSecundario {
+  width: 80%;
+  margin: auto;
+  padding: 50px 00;
+}
+
+.contenedorSecundario p {
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* <----CONTENEDOR SECUNDARIO (PARTE VERDE)*/
+/* <----CONTENEDOR SECUNDARIO (PARTE VERDE)*/
+/* <----CONTENEDOR SECUNDARIO (PARTE VERDE)*/
+
+
+/* TABLAS ---->*/
+/* TABLAS ---->*/
+/* TABLAS ---->*/
+table.tabla_Principal {
+  width: 100%;
+  height: 100%;
+}
+
+.contenido_Tabla {
+  font-size: 12px;
+  background-color: rgba(0, 0, 0, 0.8);
+  user-select: none;
+  padding: 2px;
+
+}
+
+table.tabla_Principal td {
+  text-align: center;
+  padding: 0.2%;
+}
+
+/* <----TABLAS*/
+/* <----TABLAS*/
+/* <----TABLAS*/
+
+/* FORMULARIOS Y MENSAJES ALERTA ---->*/
+/* FORMULARIOS Y MENSAJES ALERTA ---->*/
+/* FORMULARIOS Y MENSAJES ALERTA ---->*/
+span.msg_Alerta {
+  color: red;
+  font-size: 14;
+  font-style: italic;
+}
+
+.invalid-feedback {
+  color: red;
+  font-size: 14;
+  font-style: italic;
+}
+
+.formulario_Principal {
+  width: fit-content;
+  align-items: center;
+  align-content: center;
+}
+
+label {
+  padding: 5px 5px 5px 5px;
+  background-color: rgba(0, 0, 0, 0.8);
+  user-select: none;
+  font-size: 12;
+}
+
+.requiredfield {
+  padding: 5px 5px 5px 5px;
+  background-color: rgba(0, 0, 0, 0.8);
+  user-select: none;
+  font-size: 12;
+}
+
+.form-group {
+  text-align: left;
+  padding: 5px;
+}
+
+.form-control {
+  margin: 5px;
+}
+
+.formulario_Principal button {
+  background: rgba(35, 214, 29, 0.5);
+  color: #fff;
+  text-decoration: none;
+  font-size: 9px;
+  padding: 5px 5px;
+  cursor: pointer;
+}
+
+.formulario_Principal button:hover {
+  background: rgba(15, 90, 12, 0.5);
+}
+
+/* <---- FORMULARIOS Y MENSAJES ALERTA */
+/* <---- FORMULARIOS Y MENSAJES ALERTA */
+/* <---- FORMULARIOS Y MENSAJES ALERTA */
+
+
+@media only screen and (max-width:600px) {
+  header {
+    display: block;
+  }
+
+  .logo {
+    margin-left: 15px;
+  }
+
+  .nav-toggle {
+    display: block;
+    position: absolute;
+    cursor: pointer;
+    margin: 0 1rem;
+    top: 25px;
+    right: 0;
+  }
+
+  .nav-toggle img {
+    width: 25px;
+  }
+
+  .close,
+  input[type='checkbox'] {
+    display: none;
+  }
+
+  #nav-checkboxx:Checked~.nav-menu {
+    background-color: #cc0000;
+    margin-top: 10px;
+    padding: 10px 0;
+    border-top: 1px solid #fff0;
+  }
+
+  .nav-menu li {
+    display: none;
+    margin: 10px 0;
+  }
+
+  #nav-checkbox:checked~ul.nav-menu li {
+    display: block;
+  }
+
+  #nav-checkbox:checked~label.nav-toggle .open {
+    display: none;
+  }
+
+  #nav-checkbox:checked~label.nav-toggle .close {
+    display: block;
+  }
+
+  .contenedorInicial h1 {
+    font-size: 25px;
+  }
+
+  .contenedorInicial h3 {
+    font-size: 15px;
+  }
+
+  .cuerpo .secundario {
+    width: 100%;
+  }
+
+  .cuerpo .terciario {
+    width: 100%;
+  }
+
+  .cuerpo .cuarto {
+    width: 100%;
+  }
+
+}

@@ -1,0 +1,69 @@
+{% extends "CIISEVAppPrincipal/base.html" %}
+{% block contenedorSecundario %}
+<div class="contenedorInicial">
+    <div class="contenedor_100">
+        <h1 class="titulo_Principal"> | AAISEV | Lista de Archivos Planos | {{ user.username }}</h1>
+    </div>
+
+    <a class="btn_verde" href="{% url 'subir_archivo' %}">Subir nuevo archivo</a>
+    <div class="contenedor_100">
+        <table class="tabla_Principal">
+            <thead>
+                <tr>
+                    <th>
+                        <h2 class="titulo_ContenidoPrincipal">Título</h2>
+                    </th>
+                    <th>
+                        <h2 class="titulo_ContenidoPrincipal">Usuario</h2>
+                    </th>
+                    <th>
+                        <h2 class="titulo_ContenidoPrincipal">Link</h2>
+                    </th>
+                    <th>
+                        <h2 class="titulo_ContenidoPrincipal">Descargar</h2>
+                    </th>
+                    <th>
+                        <h2 class="titulo_ContenidoPrincipal">Eliminar</h2>
+                    </th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for Archivo in Archivos %}
+                <tr>
+                    <td>
+                        <h2 class="contenido_Tabla">{{ Archivo.titulo }}</h2>
+                    </td>
+                    <td>
+                        <h2 class="contenido_Tabla">{{ Archivo.usuario}}</h2>
+                    </td>
+                    <td>
+                        <h2 class="contenido_Tabla">{{ Archivo.archivoPlano }}</h2>
+                    </td>
+                    <td>
+                        <h2 class="contenido_Tabla"><a class="btn_verde"
+                                href="{{Archivo.archivoPlano.url}}">Descargar</a></h2>
+
+                    </td>
+                    <td>
+                        <h2 class="contenido_Tabla"><a class="btn_rojo"
+                                href="{% url 'eliminar_archivo' Archivo.id %}">Eliminar</a></h2>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        {% if messages %}
+        {% for message in messages %}
+        <span class="msg_Alerta"> {{message}} </span>
+        {% endfor %}
+        {% endif %}
+        <br>
+    </div>
+</div>
+<div class="contenedorSecundario">
+    <nav class="cajonBlanco">
+        <h2>Upload</h2>
+        <p>Seleccione el archivo plano que desea subir</p>
+    </nav>
+</div>
+{% endblock contenedorSecundario %}

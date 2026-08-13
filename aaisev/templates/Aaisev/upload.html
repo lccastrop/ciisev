@@ -1,0 +1,31 @@
+<!-- {% extends "CIISEVAppPrincipal/base.html" %}
+
+{% block contenedorSecundario %}
+
+<div class="contenedorInicial">
+    <h1>CARGA DE ARCHIVOS</h1>
+    <h3>
+        origen de los datos: Archivo plano
+    </h3>
+    <a href="#">Suscribe Now</a>
+</div>
+<div class="contenedorSecundario">
+    <nav class="cajonBlanco">
+        <h2>Upload</h2>
+        <p>Seleccione el archivo plano que desea subir</p>
+        <form method="post" enctype="multipart/form-data">
+            {% csrf_token %}
+            <input type="file" name="document"><br><br>
+            <button type="submit">Subir Archivo</button>
+        </form>
+
+        {% if url %}
+
+        <p>Archivo subido: <a href="{{ url }}">{{ url }}</a></p>
+
+        {% endif %}
+
+    </nav>
+</div>
+
+{% endblock %} -->

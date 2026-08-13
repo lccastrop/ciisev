@@ -1,0 +1,69 @@
+{% load static %}
+<html>
+
+
+<head>
+  <!-- EVITAR CACHE -->
+  <meta http-equiv="Expires" contenedorSecundario="0">
+  <meta http-equiv="Last-Modified" contenedorSecundario="0">
+  <meta http-equiv="Cache-Control" contenedorSecundario="no-cache, mustrevalidate">
+  <meta http-equiv="Pragma" contenedorSecundario="no-cache">
+  <!-- EVITAR CACHE -->
+
+  <meta charset="utf-8" />
+  <meta name="viewport" contenedorSecundario="width=sevice-width" />
+  <link rel="icon" href="{% static 'CIISEVAppPrincipal/img/logoTorreCIISEV.png'%}">
+  <title>CIISEV-WEB</title>
+  <link rel="stylesheet" type="text/css" href="{% static 'CIISEVAppPrincipal/css/style.css'%}" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="{% static 'CIISEVAppPrincipal/img/logoNombreCIISEV.png'%}">
+    </div>
+    <div class="navigation">
+      <input type="checkbox" id="nav-checkbox" />
+      <label for="nav-checkbox" class="nav-toggle">
+        <img src="{% static 'CIISEVAppPrincipal/img/open.png'%}" ;" alt="open
+          menu" class="open"> <img src="{% static 'CIISEVAppPrincipal/img/close.png'%}" ;" alt="close menu"
+          class="close">
+      </label>
+
+      <ul class="nav-menu">
+        <li><a href="{% url 'HomeUrlsApp' %}">Home</a></li>
+        <li><a href="{% url 'BlogUrlsApp' %}">Blog</a></li>
+        <li><a href="{% url 'NoticiasUrlsApp' %}">Noticias</a></li>
+        <li><a href="{% url 'HomeAaisev' %}">AAISEV-APP</a></li>
+        <li><a href="{% url 'Contacto' %}">Contacto</a></li>
+        <li><a href="{% url 'ApoyoUrlsApp' %}">Apoyo</a></li>
+
+        {% if user.is_authenticated %}
+        <li><a href="#">PERFIL | {{user.username}}</a></li>
+        <li><a href="{% url 'cerrar_sesion' %}">Cerrar Sesion</a></li>
+        {% else %}
+        <li><a href="{% url 'logear' %}">Login</a></li>
+        <li><a href="{% url 'Autenticacion' %}">Registrarse</a></li>
+        {% endif %}
+      </ul>
+    </div>
+  </header>
+
+  {% block contenedorSecundario %} {% endblock %}
+  <script>
+    $(document).ready(function () {
+      $(window).bind("scroll", function () {
+        var gap = 50;
+        if ($(window).scrollTop() > gap) {
+          $("header").addClass("active");
+        } else {
+          $("header").removeClass("active");
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>

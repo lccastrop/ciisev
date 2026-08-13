@@ -1,0 +1,17 @@
+{% extends "CIISEVAppPrincipal/base.html" %}
+{% load crispy_forms_tags %}
+{% block contenedorSecundario %}
+<div class="contenedorInicial">
+    <h1>Subir Archivo</h1><br>
+    <form method="post" enctype="multipart/form-data" class="formulario_Principal">
+        {% csrf_token %}
+        {{ form|crispy }}
+        <button type="submit">Subir Archivo</button>
+    </form>
+</div>
+<div class="contenedorSecundario">
+    <nav class="cajonBlanco">
+
+    </nav>
+</div>
+{% endblock %}

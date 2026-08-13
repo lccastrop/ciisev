@@ -1,0 +1,21 @@
+{% extends "CIISEVAppPrincipal/base.html" %}
+{% load static %}
+{% load crispy_forms_tags %}
+{% block contenedorSecundario %}
+<div class="contenedorInicial">
+    <div class="contenedor_100_columna">
+        <h1 class="titulo_Principal"> Registro</h1>
+    </div>
+
+    <form method="post" action="" class="formulario_Principal">
+        {% csrf_token %}
+        <div>
+            {{ form|crispy }}
+            <p class="parrafo_botones">
+                <button type="submit" class="btn_verde">Registrarse</button>
+            </p>
+        </div>
+    </form>
+
+</div>
+{% endblock contenedorSecundario %}
